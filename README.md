@@ -1,4 +1,4 @@
-<!-- <div>
+ <div>
   <img style="100%" src="https://capsule-render.vercel.app/api?type=speech&height=90&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=scaleIn&desc=Hi%20,%20I'm%20Anushka!&descSize=30&descAlign=50&descAlignY=50&color=gradient"  />
 </div>
 
@@ -47,11 +47,11 @@
   <img src="https://cdn.simpleicons.org/numpy/013243" height="40" alt="numpy logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/jupyter/F37626" height="40" alt="jupyter logo"  />
-</div> -->
+</div> 
 
 
 
-## About Me
+<!--## About Me
 
 I’m currently working on A data analysis project using python and building a portfolio of data science projects  
   
@@ -70,7 +70,7 @@ I’m currently working on A data analysis project using python and building a p
 <img src="https://img.shields.io/badge/ChatGPT-74aa9c?logo=openai&logoColor=white"> 
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=000"> 
 <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white"> 
-<img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff"> 
+<img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff"-->
 
 ## GitHub Stats
 
@@ -80,6 +80,6 @@ I’m currently working on A data analysis project using python and building a p
 <img alt="Mark streak" src="https://github-readme-streak-stats-five-roan.vercel.app?user=anushkag2006&theme=dark"></td><td width="50%" align="center">
 <img align="center" src="https://readme-stats-fork-mauve.vercel.app/api/top-langs/?username=anushkag2006&theme=dark&hide_border=false&no-bg=true&no-frame=true&langs_count=6"></td></tr></tbody></table>
 
-## Connect with me
+<!--## Connect with me
 
-<p align="center">🔗 LinkedIn: <a href="https://www.linkedin.com/in/anushka-396223317/" target="_blank">Anushka</a> Email: anushkag0802@gmail.com</p>
+<p align="center">🔗 LinkedIn: <a href="https://www.linkedin.com/in/anushka-396223317/" target="_blank">Anushka</a> Email: anushkag0802@gmail.com</p>-->
