@@ -4,7 +4,7 @@
 
 ###
 
-<h3 align="center">AI Enthusiast</h3>
+<h3 align="center">Data science Enthusiast</h3>
 
 ###
 
