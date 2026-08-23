@@ -4,7 +4,7 @@
 
 ###
 
-<h3 align="center">Data Science Enthusiast | Passionate about turning data into insights</h3>
+<h3 align="center">AI Enthusiast</h3>
 
 ###
 
