@@ -9,7 +9,7 @@
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- Aspiring AI/ML Engineer with a foundation in Mathematics. I like turning messy, real-world data into models that actually work from predicting industrial failures to building NLP systems that summarize research papers.
+- Aspiring Data Scientist with a foundation in Mathematics. I like turning messy, real-world data into models that actually work from predicting industrial failures to building NLP systems that summarize research papers.
 - 🎓 MCA student | 🤖 aspiring AI/ML engineer
 - 🧠 currently building: classification + NLP systems
 - 📚 currently learning: MCA coursework + LLM fine-tuning
